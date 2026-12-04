@@ -17,7 +17,7 @@ export function ProvisionalTag({
   return (
     <span
       title={resolvedNote}
-      className="inline-flex items-center gap-1 rounded-md border border-amber-300/80 bg-amber-50 px-2 py-0.5 text-[11px] font-medium text-amber-900"
+      className="inline-flex items-center gap-1 rounded-md border border-amber-200/90 bg-amber-50/80 px-2 py-0.5 text-[11px] font-medium text-amber-900"
     >
       <HelpCircle className="h-3 w-3 shrink-0 text-amber-700" aria-hidden="true" />
       <span>

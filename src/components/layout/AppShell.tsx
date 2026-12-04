@@ -10,7 +10,7 @@ export function AppShell() {
   const menuButtonRef = useRef<HTMLButtonElement>(null)
 
   return (
-    <div className="flex min-h-screen bg-slate-50 text-slate-900">
+    <div className="flex min-h-screen bg-[#f4f7fb] text-slate-900">
       <SidebarNav
         isDesktopCollapsed={isDesktopCollapsed}
         onToggleDesktopCollapse={() => setIsDesktopCollapsed((prev) => !prev)}
